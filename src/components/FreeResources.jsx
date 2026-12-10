@@ -39,7 +39,7 @@ function CoverTile({ item, className = '' }) {
     />
   ) : (
     <div className={`bg-[#EFEDE6] border ${HAIRLINE} flex items-center justify-center ${MUTED} ${className}`}>
-      <Icon size={24} strokeWidth={1.25} aria-hidden="true" />
+      <Icon size={32} strokeWidth={1.25} aria-hidden="true" />
     </div>
   );
 }
@@ -165,52 +165,51 @@ export default function FreeResources({ lineLink, onBackToHome }) {
           </div>
         </div>
 
-        <ul>
+        <ul className="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {shown.map((item) => {
             const Icon = iconFor(item.category);
             return (
-              <li key={item.id} className={`group relative border-b ${HAIRLINE} py-6 md:py-7 hover:bg-[#111]/[0.025] transition-colors`}>
-                <div className="grid grid-cols-[1fr_auto] md:grid-cols-[64px_1fr_auto] gap-x-6 gap-y-3 items-start px-0 md:px-2">
-                  <span className="hidden md:block font-mono text-sm tabular-nums text-[#8A877E] pt-1">{formatNumber(item.number)}</span>
-
-                  <div className="min-w-0">
-                    <div className={`flex flex-wrap items-center gap-x-3 gap-y-1 text-xs ${MUTED}`}>
-                      <span className="md:hidden font-mono tabular-nums text-[#8A877E]">{formatNumber(item.number)}</span>
-                      <span className="inline-flex items-center gap-1.5">
-                        <Icon size={14} strokeWidth={1.5} aria-hidden="true" /> {item.category}
-                      </span>
-                      {item.readTime && <span>อ่าน {item.readTime}</span>}
+              <li
+                key={item.id}
+                className={`group relative flex flex-col rounded-xl bg-white border ${HAIRLINE} overflow-hidden hover:border-[#111]/30 transition-colors`}
+              >
+                <div className="overflow-hidden">
+                  <CoverTile
+                    item={item}
+                    className="w-full aspect-[1200/630] border-0 border-b border-[#111]/10 transition-transform duration-500 group-hover:scale-[1.025]"
+                  />
+                </div>
+                <div className="flex flex-col flex-1 p-5 md:p-6">
+                  <div className={`flex items-center justify-between gap-3 text-xs ${MUTED}`}>
+                    <span className="inline-flex items-center gap-1.5">
+                      <Icon size={14} strokeWidth={1.5} aria-hidden="true" /> {item.category}
+                    </span>
+                    <span className="font-mono tabular-nums text-[#8A877E]">
+                      {formatNumber(item.number)}{item.readTime ? ` · ${item.readTime}` : ''}
+                    </span>
+                  </div>
+                  <h2 className="mt-3 font-display font-medium text-lg md:text-xl leading-snug">
+                    <button
+                      onClick={() => openItem(item)}
+                      className={`text-left after:absolute after:inset-0 ${FOCUS} rounded`}
+                    >
+                      {item.title}
+                    </button>
+                  </h2>
+                  {item.summary && <p className="mt-2 text-sm text-[#55534D] leading-relaxed line-clamp-3">{item.summary}</p>}
+                  {item.tags.length > 0 && (
+                    <div className="relative z-10 mt-auto pt-4 flex flex-wrap gap-x-3 gap-y-1">
+                      {item.tags.slice(0, 3).map((tag) => (
+                        <button
+                          key={tag}
+                          onClick={() => setActiveTag((p) => (p === tag ? null : tag))}
+                          className={`font-mono text-xs text-[#6F6C63] hover:text-[#111] transition-colors ${FOCUS} rounded`}
+                        >
+                          {tag}
+                        </button>
+                      ))}
                     </div>
-                    <h2 className="mt-2 font-display font-medium text-xl md:text-2xl leading-snug">
-                      <button
-                        onClick={() => openItem(item)}
-                        className={`text-left after:absolute after:inset-0 ${FOCUS} rounded`}
-                      >
-                        <span className="bg-[linear-gradient(currentColor,currentColor)] bg-[length:0_1px] bg-left-bottom bg-no-repeat group-hover:bg-[length:100%_1px] transition-[background-size] duration-300">
-                          {item.title}
-                        </span>
-                      </button>
-                    </h2>
-                    {item.summary && <p className="mt-2 max-w-2xl text-sm text-[#55534D] leading-relaxed line-clamp-2">{item.summary}</p>}
-                    {item.tags.length > 0 && (
-                      <div className="relative z-10 mt-3 flex flex-wrap gap-x-4 gap-y-1">
-                        {item.tags.slice(0, 4).map((tag) => (
-                          <button
-                            key={tag}
-                            onClick={() => setActiveTag((p) => (p === tag ? null : tag))}
-                            className={`font-mono text-xs text-[#6F6C63] hover:text-[#111] transition-colors ${FOCUS} rounded`}
-                          >
-                            {tag}
-                          </button>
-                        ))}
-                      </div>
-                    )}
-                  </div>
-
-                  <div className="flex items-start gap-4">
-                    <CoverTile item={item} className="hidden sm:flex w-28 aspect-[1200/630] rounded-lg" />
-                    <ArrowUpRight size={18} strokeWidth={1.5} className="hidden md:block mt-1 text-[#8A877E] group-hover:text-[#111] transition-colors" aria-hidden="true" />
-                  </div>
+                  )}
                 </div>
               </li>
             );
