@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import FreeResources from './components/FreeResources';
 import AINews from './components/AINews';
+import PaperKit from './components/PaperKit';
 import {
   Code, Database, Zap, Users, MessageCircle, CheckCircle, ArrowRight, Menu, X,
   Layout, Server, Bot, Clapperboard, Sparkles, Sheet, Clock, Video, BookOpen, User, Palette, Monitor, Globe
@@ -1098,6 +1099,9 @@ const App = () => {
           </div>
         </div>
       </section>
+
+      {/* Paper Kit product */}
+      <PaperKit en={en} />
 
       {/* Portfolio Section */}
       <section id="portfolio" className="py-32 px-6 md:px-12 lg:px-16 bg-white border-t border-[#E6E4DD]">
