@@ -3,6 +3,7 @@
 export const FREE_RESOURCES = [
   {
     id: "vibe-flow-ui-prompt-template",
+    coverImage: "/resources/vibe-flow-ui-prompt-template.svg",
     title: "VibeFlow UI — Prompt Template สร้าง Web App UI สำเร็จรูปด้วย AI",
     subtitle: "เปลี่ยนภาษาคนให้กลายเป็น React Application พร้อมใช้งานจริงแบบ Production-Ready ในไม่กี่วินาที",
     category: "Vibe Coding",
@@ -60,6 +61,7 @@ export const FREE_RESOURCES = [
   },
   {
     id: "reverse-engineering-prompt",
+    coverImage: "/resources/reverse-engineering-prompt.svg",
     title: "Reverse Engineering Prompt — แกะสูตรแนวคิดคนสำเร็จด้วย AI",
     subtitle: "เปลี่ยนผลงาน รูปแบบ หรือความสำเร็จของคนอื่น ให้กลายเป็น Framework และ Action Plan ที่คุณนำมาปรับใช้ได้ทันที",
     category: "Prompt Engineering",
@@ -111,6 +113,7 @@ export const FREE_RESOURCES = [
   },
   {
     id: "ai-calendar-assistant-guide",
+    coverImage: "/resources/ai-calendar-assistant-guide.svg",
     title: "วิธีทำ AI Calendar Assistant ด้วย ChatGPT Work & Custom Skills",
     subtitle: "จัดตารางงาน สรุปนัดหมาย และเตรียมวาระประชุมให้อัตโนมัติในทุกเช้า",
     category: "Automation",
@@ -159,6 +162,7 @@ export const FREE_RESOURCES = [
   },
   {
     id: "ai-carousel-visual-system",
+    coverImage: "/resources/ai-carousel-visual-system.svg",
     title: "เทคนิคสร้าง Carousel + 'สไตล์ภาพ' ของตัวเองด้วย ChatGPT & AI Visual",
     subtitle: "คุมภาพ Carousel ให้มีเอกลักษณ์ แบรนด์เดียวกันทุกหน้า พร้อม Prompt ล็อกองค์ประกอบ",
     category: "AI Visual",
@@ -205,6 +209,7 @@ Maintain exact visual tokens for subsequent slide prompts.`,
   },
   {
     id: "free-platforms-for-deploying-web-apps",
+    coverImage: "/resources/free-platforms-for-deploying-web-apps.svg",
     title: "12 แพลตฟอร์มสำหรับ Deploy เว็บไซต์และ Web App ฟรี (Free Tier 2025)",
     subtitle: "รวมลิงก์และช่องทางนำเว็บและแอปของคุณขึ้นออนไลน์โดยไม่ต้องเสียค่าเช่า Hosting",
     category: "Vibe Coding",
@@ -244,6 +249,7 @@ npm run build
   },
   {
     id: "claude-html-video-mp4",
+    coverImage: "/resources/claude-html-video-mp4.svg",
     title: "Claude สร้างวีดีโอ HTML + MP4 ผ่านเว็บไซต์",
     subtitle: "เปลี่ยนไอเดียให้กลายเป็น Animated Video โดยใช้ Claude สร้าง HTML แล้ว Render เป็น MP4 ผ่าน npx hyperframes",
     category: "AI Visual",
@@ -300,6 +306,7 @@ npm run build
   },
   {
     id: "chatgpt-opencut-video-editor",
+    coverImage: "/resources/chatgpt-opencut-video-editor.svg",
     title: "ให้ ChatGPT/Codex ช่วยตัดต่อวิดีโอด้วย OpenCut — ตอนนี้ทำได้แค่ไหน?",
     subtitle: "สถานะ AI Integration ล่าสุด ส.ค. 2026 และ Prompt พร้อมใช้สำหรับ Video Editor Workflow",
     category: "AI Visual",
@@ -349,6 +356,7 @@ npm run build
   },
   {
     id: "carousel-visual-identity-system",
+    coverImage: "/resources/carousel-visual-identity-system.svg",
     title: "สร้าง Visual Identity ของตัวเองสำหรับ Carousel ด้วย ChatGPT",
     subtitle: "ไม่ต้องเก่งดีไซน์ แค่มี Reference + ChatGPT ก็มีสไตล์ภาพที่ชัดเจนและใช้ซ้ำได้ทุกงาน",
     category: "AI Visual",
@@ -411,6 +419,7 @@ npm run build
   },
   {
     id: "claude-ai-influencer-system",
+    coverImage: "/resources/claude-ai-influencer-system.svg",
     title: "Claude สร้าง AI Influencer — ตั้งแต่ Persona จนถึงระบบโพสต์อัตโนมัติ",
     subtitle: "Pinterest → Claude → AI Content → Sales คู่มือภาพรวม 4 ขั้นตอน + 2 Prompt พร้อมใช้",
     category: "Automation",
@@ -467,6 +476,7 @@ npm run build
   },
   {
     id: "notebooklm-claude-skills-factory",
+    coverImage: "/resources/notebooklm-claude-skills-factory.svg",
     title: "เปลี่ยน NotebookLM เป็นโรงงานผลิต Claude Skills",
     subtitle: "วิเคราะห์ความรู้ทั้งหมดใน Notebook แล้วแตกออกเป็น Skill Library ที่พร้อมใช้กับ Claude ได้ทันที",
     category: "Automation",
@@ -571,6 +581,7 @@ Use only verifiable facts from the provided sources.`,
   },
   {
     id: "prototype-to-pro-web-app",
+    coverImage: "/resources/prototype-to-pro-web-app.svg",
     title: "🔮 From Prototype to Pro: Web App Resource Vault",
     subtitle: "อัปเกรดจาก Single File Prototype สู่ Web App ระดับโปรที่พร้อม Scale — พร้อม 30 AI Builder Tools",
     category: "Vibe Coding",
@@ -623,6 +634,7 @@ TikTok/Instagram Story ได้ง่าย และสร้าง Viral Loop
   },
   {
     id: "tarot-mediapipe-webapp",
+    coverImage: "/resources/tarot-mediapipe-webapp.svg",
     title: "WebApp Tarot + MediaPipe — สร้างไพ่ทาโรต์ควบคุมด้วยมือจริง",
     subtitle: "ไฟล์ HTML ไฟล์เดียว + Gemini = เว็บดูดวงสุดล้ำที่ใช้กล้องจับมือแทนเมาส์ได้เลยทันที",
     category: "Vibe Coding",
@@ -679,6 +691,7 @@ Features:
   },
   {
     id: "dashboard-redesign-ai",
+    coverImage: "/resources/dashboard-redesign-ai.svg",
     title: "เสก Dashboard เก่าให้เป็น UI สุดล้ำด้วย AI — ใน 5 ขั้นตอน",
     subtitle: "ใช้แค่ 2 รูป + 1 Prompt ใน Gemini Canvas หรือ Claude Design แปลง Dashboard น่าเบื่อให้กลายเป็น UI ระดับโปรทันที",
     category: "Vibe Coding",
@@ -723,6 +736,7 @@ After generating, I will ask you to fine-tune specific elements.`,
   },
   {
     id: "50-plus-claude-skills-directory",
+    coverImage: "/resources/50-plus-claude-skills-directory.svg",
     title: "รวม 50+ Claude Skills ที่ควรรู้จัก — จัดหมวดครบ 8 กลุ่ม",
     subtitle: "Meta Skills, Coding, Design, Business, Media, Docs, Multi-Agent — รวมลิงก์ GitHub พร้อมใช้ทุก Skill",
     category: "Claude Skills",
